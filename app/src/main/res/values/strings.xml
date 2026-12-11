@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Portfolio Showcase</string>
+    <string name="nav_header_title">Nathaniel Pudleiner</string>
+    <string name="nav_header_subtitle">npudleiner@student.sictc.edu</string>
+
+    <!-- Menu items -->
+    <string name="menu_home">Home (About Me &amp; Resume)</string>
+    <string name="menu_mad_libs">Mad Libs 3000</string>
+    <string name="menu_sci_fi">Sci-Fi Name Generator</string>
+    <string name="menu_guess_number">Guess The Number</string>
+    <string name="action_credits">Credits</string>
+    <string name="nav_header_desc">Navigation Header Image</string>
+
+    <!-- Nathaniel's Mad Libs Strings -->
+    <string name="title_select_story">🔥 SUPER MAD LIBS 3000 🔥</string>
+    <string name="subtitle_select_story">Pick a story template or click Random if you dare! 😎</string>
+    <string name="title_space_adventure">🚀 SPACE ADVENTURE!!!</string>
+    <string name="desc_space_adventure">Fly to outer space and battle weird aliens</string>
+    <string name="title_zoo_day">🦁 CRAZY ZOO DAY!!!</string>
+    <string name="desc_zoo_day">Go to the zoo and see animals doing wild stuff!</string>
+    <string name="title_magic_recipe">🔮 SECRET MAGIC RECIPE!!!</string>
+    <string name="desc_magic_recipe">Cook up a potion with hilarious ingredients!</string>
+    <string name="title_random_story">🎲 I\'M FEELING LUCKY (RANDOM)!!</string>
+    <string name="desc_random_story">Type your words first &amp; let randomness choose!</string>
+
+    <string name="header_input_instructions">👇 TYPE IN YOUR 8 WORDS BELOW 👇</string>
+    <string name="prompt_name">Person\'s Name (e.g. Bob)</string>
+    <string name="prompt_place">Place / Location (e.g. Taco Bell)</string>
+    <string name="prompt_adjective">Adjective (e.g. Smelly, Epic)</string>
+    <string name="prompt_noun">Noun (e.g. Banana, Robot)</string>
+    <string name="prompt_verb_ing">Verb with -ing (e.g. Dancing)</string>
+    <string name="prompt_plural_noun">Plural Noun (e.g. Monkeys)</string>
+    <string name="prompt_number">Number (e.g. 9000)</string>
+    <string name="prompt_exclamation">Exclamation (e.g. BRUH! WOW!)</string>
+
+    <string name="story_title_format">Story: %1$s</string>
+    <string name="input_required_error">You forgot this one!</string>
+
+    <string name="btn_generate">🎉 MAKE MY STORY NOW! 🎉</string>
+    <string name="btn_back_selection">⬅️ GO BACK TO CHOOSING</string>
+    <string name="btn_start_over">💥 PLAY AGAIN / NEW MAD LIB! 💥</string>
+    <string name="title_output_header">🎉 YOUR EPIC COMPLETED STORY! 🎉</string>
+    <string name="validation_error">You have to fill in ALL 8 words first!! 😅</string>
+
+    <!-- Nathaniel's Sci-Fi Name Generator Strings -->
+    <string name="scifi_title">Sci-Fi Name Generator</string>
+    <string name="scifi_subtitle">Enter your info below to find your alien identity &amp; origin planet!</string>
+    <string name="hint_first_name">First Name</string>
+    <string name="hint_last_name">Last Name</string>
+    <string name="hint_city">City of Birth</string>
+    <string name="hint_school">School</string>
+    <string name="hint_pet">Favorite Pet or Food</string>
+    <string name="hint_character">Favorite Sibling or Mythical Character</string>
+    <string name="btn_scifi_generate">🚀 GENERATE SCI-FI IDENTITY 🚀</string>
+    <string name="result_placeholder">Your Sci-Fi identity will appear here!</string>
+</resources>

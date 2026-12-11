@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Ball circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#0C2340"
+        android:strokeWidth="1.5"
+        android:pathData="M12,2A10,10 0,1 0,22,12A10,10 0,0 0,12,2Z" />
+    <!-- Red Stitches Left -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#BD3039"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M7,4.5C9.5,8 9.5,16 7,19.5" />
+    <!-- Red Stitches Right -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#BD3039"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M17,4.5C14.5,8 14.5,16 17,19.5" />
+</vector>

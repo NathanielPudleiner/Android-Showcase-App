@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Live Bandwidth Throughput Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:strokeColor="@color/navy_primary"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/navy_primary"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:contentDescription="Traffic Icon"
+                        app:srcCompat="@drawable/ic_server"
+                        app:tint="@color/cyan_accent" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:text="Real-Time Gateway Traffic"
+                        android:textColor="@color/white"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tv_traffic_active_iface"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="wlan0 (Wi-Fi)"
+                        android:textColor="@color/green_online"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="DOWNLOAD SPEED"
+                            android:textColor="#B0BEC5"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:id="@+id/tv_down_speed"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="0.00 KB/s"
+                            android:textColor="@color/green_online"
+                            android:textSize="22sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="40dp"
+                        android:background="#33FFFFFF" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="UPLOAD SPEED"
+                            android:textColor="#B0BEC5"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:id="@+id/tv_up_speed"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="0.00 KB/s"
+                            android:textColor="@color/cyan_accent"
+                            android:textSize="22sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Live Trackable Speed Graph Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="3dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#101820"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Live Bandwidth History Graph"
+                        android:textColor="@color/white"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="• Rx (Green)  • Tx (Cyan)"
+                        android:textColor="#B0BEC5"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <com.example.showcase.TrafficGraphView
+                    android:id="@+id/graph_traffic_history"
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:layout_marginTop="12dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Gateway Diagnostics Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="3dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:text="Gateway &amp; Link Diagnostics"
+                    android:textColor="@color/navy_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:rowCount="4">
+
+                    <TextView android:text="Gateway Router IP:" android:textColor="#546E7A" android:textSize="13sp" android:layout_marginBottom="6dp" />
+                    <TextView android:id="@+id/tv_diag_gw_ip" android:text="192.168.1.1" android:textColor="@color/cyan_accent" android:textSize="14sp" android:textStyle="bold" android:layout_gravity="end" android:layout_marginBottom="6dp" />
+
+                    <TextView android:text="Gateway MAC:" android:textColor="#546E7A" android:textSize="13sp" android:layout_marginBottom="6dp" />
+                    <TextView android:id="@+id/tv_diag_gw_mac" android:text="AA:BB:CC:DD:EE:FF" android:textColor="@color/navy_dark" android:textSize="13sp" android:fontFamily="monospace" android:layout_gravity="end" android:layout_marginBottom="6dp" />
+
+                    <TextView android:text="Wi-Fi Signal Strength:" android:textColor="#546E7A" android:textSize="13sp" android:layout_marginBottom="6dp" />
+                    <TextView android:id="@+id/tv_diag_rssi" android:text="-52 dBm (Excellent)" android:textColor="@color/green_online" android:textSize="13sp" android:textStyle="bold" android:layout_gravity="end" android:layout_marginBottom="6dp" />
+
+                    <TextView android:text="Link Speed &amp; Frequency:" android:textColor="#546E7A" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_diag_speed_freq" android:text="866 Mbps (5 GHz)" android:textColor="@color/navy_dark" android:textSize="13sp" android:layout_gravity="end" />
+                </GridLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Cumulative Interface Totals & Packet Stats -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="3dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:text="Interface Packet &amp; Data Totals"
+                    android:textColor="@color/navy_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:rowCount="4">
+
+                    <TextView android:text="Total Received (Rx):" android:textColor="#546E7A" android:textSize="13sp" android:layout_marginBottom="6dp" />
+                    <TextView android:id="@+id/tv_total_rx" android:text="0 MB" android:textColor="@color/navy_dark" android:textSize="14sp" android:textStyle="bold" android:layout_gravity="end" android:layout_marginBottom="6dp" />
+
+                    <TextView android:text="Total Transmitted (Tx):" android:textColor="#546E7A" android:textSize="13sp" android:layout_marginBottom="6dp" />
+                    <TextView android:id="@+id/tv_total_tx" android:text="0 MB" android:textColor="@color/navy_dark" android:textSize="14sp" android:textStyle="bold" android:layout_gravity="end" android:layout_marginBottom="6dp" />
+
+                    <TextView android:text="Rx / Tx Packets:" android:textColor="#546E7A" android:textSize="13sp" android:layout_marginBottom="6dp" />
+                    <TextView android:id="@+id/tv_pkt_counts" android:text="12,450 / 8,920" android:textColor="@color/navy_dark" android:textSize="13sp" android:layout_gravity="end" android:layout_marginBottom="6dp" />
+
+                    <TextView android:text="Rx / Tx Dropped:" android:textColor="#546E7A" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_pkt_dropped" android:text="0 / 0" android:textColor="@color/navy_dark" android:textSize="13sp" android:layout_gravity="end" />
+                </GridLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Active Connections Table Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="3dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:text="Active Gateway Traffic Flows &amp; Sockets"
+                    android:textColor="@color/navy_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_active_flows"
+                    android:layout_width="match_parent"
+                    android:layout_height="180dp"
+                    android:scrollbars="vertical" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>

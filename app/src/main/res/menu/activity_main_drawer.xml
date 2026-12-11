@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_mad_libs"
+            android:icon="@drawable/ic_mad_libs"
+            android:title="@string/menu_mad_libs" />
+        <item
+            android:id="@+id/nav_scifi"
+            android:icon="@drawable/ic_scifi"
+            android:title="@string/menu_sci_fi" />
+        <item
+            android:id="@+id/nav_journey_intents"
+            android:icon="@drawable/ic_game"
+            android:title="A Journey of Intents" />
+        <item
+            android:id="@+id/nav_security_app"
+            android:icon="@drawable/ic_security"
+            android:title="Cybersecurity Tools" />
+    </group>
+</menu>

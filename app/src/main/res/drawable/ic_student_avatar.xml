@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Circle Background -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M54,4C26.39,4 4,26.39 4,54C4,81.61 26.39,104 54,104C81.61,104 104,81.61 104,54C104,26.39 81.61,4 54,4Z" />
+    <!-- Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28c7.73,0 14,6.27 14,14s-6.27,14 -14,14 -14,-6.27 -14,-14 6.27,-14 14,-14z" />
+    <!-- Shoulders / Graduation Cap Style -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,62c-16.14,0 -29.28,9.75 -32.65,22.69C28.7,92.51 40.59,98 54,98c13.41,0 25.3,-5.49 32.65,-13.31C83.28,71.75 70.14,62 54,62z" />
+</vector>

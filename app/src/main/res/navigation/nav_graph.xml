@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.showcase.HomeFragment"
+        android:label="Home (About Me &amp; Resume)"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_mad_libs"
+        android:name="com.example.showcase.MadLibsFragment"
+        android:label="Mad Libs 3000"
+        tools:layout="@layout/fragment_mad_libs" />
+
+    <fragment
+        android:id="@+id/nav_scifi"
+        android:name="com.example.showcase.SciFiNameFragment"
+        android:label="Sci-Fi Name Generator"
+        tools:layout="@layout/fragment_sci_fi_name" />
+
+    <fragment
+        android:id="@+id/nav_journey_intents"
+        android:name="com.example.showcase.JourneyIntentsFragment"
+        android:label="A Journey of Intents"
+        tools:layout="@layout/fragment_journey_intents" />
+
+    <fragment
+        android:id="@+id/nav_security_app"
+        android:name="com.example.showcase.SecurityToolsFragment"
+        android:label="Cybersecurity Tools"
+        tools:layout="@layout/fragment_security_tools" />
+
+</navigation>
